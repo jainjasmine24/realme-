@@ -1,0 +1,22 @@
+.island {
+    padding:10px;
+    border-radius:12px;
+    width:150px;
+    border:1px solid grey;
+}
+
+#island-img{
+       width: 100px;
+       height: 150px;
+       border-radius: 8px 8px 0 0;
+}
+
+.island button{
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: blue;
+}
+
+.island-p{
+    font-style: italic;
+}

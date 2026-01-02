@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    font-family:'Times New Roman';
+}
+.flex-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:50vh;
+    gap: 70px;
+    background-color:black;
+}
+
+.box{
+    width:150px;
+    height: 200px;
+    background-color:darkgrey;
+    color:rgb(161, 121, 182);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    flex-direction: row;
+}
